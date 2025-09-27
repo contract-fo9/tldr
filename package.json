@@ -33,7 +33,7 @@
     "react-dom": "^18.3.1",
     "react-markdown": "^9.0.1",
     "twitter-api-v2": "^1.19.0",
-    "use-debounce": "^10.0.3"
+    "use-debounce": "^10.0.6"
   },
   "devDependencies": {
     "@types/mailchimp__mailchimp_marketing": "^3.0.20",
